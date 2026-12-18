@@ -20,6 +20,10 @@
     {
       "matchDepTypes": ["devDependencies", "dependency-groups"],
       "automerge": true
+    },
+    {
+      "matchDepTypes": ["requires-python"],
+      "enabled": false
     }
   ]
 }
