@@ -4,7 +4,7 @@ version = "1.5.4"
 description = "Atlas BI Library Search ETL"
 authors = [{ name = "Christopher Pickering", email = "cpickering@rhc.net" }]
 license = "GPL-3.0-or-later"
-requires-python = ">=3.15.2"
+requires-python = ">=3.11"
 dependencies = [
   "pyodbc>=5.5.0",
   "pysolr>=3.11.0",
